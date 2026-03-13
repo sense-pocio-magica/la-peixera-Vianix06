@@ -1,9 +1,13 @@
 ﻿namespace Tasca;
 
-internal class Program
+class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        Peixera p = new Peixera();
+
+        p.Simula(100);
+
+        p.MostrarResultats();
     }
 }
